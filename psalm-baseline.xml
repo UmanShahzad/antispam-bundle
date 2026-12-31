@@ -31,7 +31,6 @@
       <code><![CDATA[$profile]]></code>
       <code><![CDATA[$profile]]></code>
       <code><![CDATA[$profile]]></code>
-      <code><![CDATA[$profile]]></code>
     </InvalidArgument>
   </file>
   <file src="src/EventSubscriber/FormProfileSubscriber.php">

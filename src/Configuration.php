@@ -219,6 +219,9 @@ final class Configuration
         ;
     }
 
+    /**
+     * @psalm-param NodeBuilder<*> $profile
+     */
     private static function addVpnDetectionSection(NodeBuilder $profile): void
     {
         $profile

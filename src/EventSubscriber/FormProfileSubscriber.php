@@ -122,6 +122,9 @@ class FormProfileSubscriber implements EventSubscriberInterface, LoggerAwareInte
     /**
      * Dispatch aggegrated events and merge all AntiSpamFormError instances into one if we are running a stealthy
      * operation in this form profile.
+     *
+     * @phpstan-param PostSubmitEvent $event
+     * @psalm-param PostSubmitEvent<mixed> $event
      */
     public function onPostSubmit(PostSubmitEvent $event): void
     {
@@ -151,6 +154,9 @@ class FormProfileSubscriber implements EventSubscriberInterface, LoggerAwareInte
 
     /**
      * This is the only check that leaves the server, so it runs last, and only for a form that passed all others.
+     *
+     * @phpstan-param PostSubmitEvent $event
+     * @psalm-param PostSubmitEvent<mixed> $event
      */
     private function checkIpAddress(PostSubmitEvent $event, ?string $ip): void
     {
